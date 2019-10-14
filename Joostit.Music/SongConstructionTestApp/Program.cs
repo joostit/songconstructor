@@ -22,9 +22,9 @@ namespace SongConstructionTestApp
 
             string output = "HappyBirthdayPietje.mp3";
 
-            Console.WriteLine("Staring building");
+            Console.WriteLine("Combining audio files...");
             builder.MergeMp3Tracks(input, output);
-            Console.WriteLine("Done building");
+            Console.WriteLine($"Done. File saved as {output}");
 
             Console.ReadKey();
 
